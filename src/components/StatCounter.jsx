@@ -36,7 +36,7 @@ export default function StatCounter({ value, label, prefix = '', suffix = '', co
         fontFamily: 'var(--font-display)',
         fontSize: 'clamp(2.5rem, 5vw, 4rem)',
         fontWeight: 700,
-        color: '#fff',
+        color: 'var(--color-text-primary)',
         lineHeight: 1,
         marginBottom: '8px',
       }}>

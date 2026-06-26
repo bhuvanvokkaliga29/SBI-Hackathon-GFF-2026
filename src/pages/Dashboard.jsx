@@ -23,7 +23,7 @@ export default function Dashboard() {
     gap: '12px',
     padding: '10px 14px',
     borderRadius: '10px',
-    background: isActive ? 'rgba(255,255,255,0.1)' : 'transparent',
+    background: isActive ? 'rgba(0,48,135,0.1)' : 'transparent',
     color: isActive ? '#FFFFFF' : '#94A3B8',
     textDecoration: 'none',
     fontSize: '0.85rem',
@@ -43,14 +43,14 @@ export default function Dashboard() {
             style={{ display: 'flex', alignItems: 'center', gap: '8px', cursor: 'pointer' }}
           >
             <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
-              <circle cx="18" cy="18" r="16" stroke="#FFFFFF" strokeWidth="1.5" opacity="0.4" />
-              <circle cx="18" cy="18" r="10" stroke="#FFFFFF" strokeWidth="1" opacity="0.6" />
-              <circle cx="18" cy="18" r="5" fill="#FFFFFF" opacity="0.8" />
-              <circle cx="18" cy="18" r="2.5" fill="#fff" />
+              <circle cx="18" cy="18" r="16" stroke="var(--color-sbi-navy)" strokeWidth="1.5" opacity="0.4" />
+              <circle cx="18" cy="18" r="10" stroke="var(--color-sbi-navy)" strokeWidth="1" opacity="0.6" />
+              <circle cx="18" cy="18" r="5" fill="var(--color-sbi-navy)" opacity="0.8" />
+              <circle cx="18" cy="18" r="2.5" fill="var(--color-sbi-navy)" />
             </svg>
             <span style={{ fontFamily: 'var(--font-display)', fontSize: '1rem', fontWeight: 700 }}>
-              <span style={{ color: '#FFFFFF' }}>SBI</span>{' '}
-              <span style={{ color: '#fff' }}>JanMitra</span>
+              <span style={{ color: 'var(--color-text-primary)' }}>SBI</span>{' '}
+              <span style={{ color: 'var(--color-text-primary)' }}>JanMitra</span>
             </span>
           </div>
           <button
@@ -66,7 +66,7 @@ export default function Dashboard() {
         <div style={{
           padding: '16px',
           borderRadius: '12px',
-          background: 'rgba(255,255,255,0.03)',
+          background: 'rgba(0,48,135,0.05)',
           border: '1px solid rgba(255,255,255,0.06)',
           marginBottom: '24px',
         }}>
@@ -85,7 +85,7 @@ export default function Dashboard() {
               👤
             </div>
             <div>
-              <p style={{ fontSize: '0.85rem', fontWeight: 600, color: '#fff' }}>Rahul Sharma</p>
+              <p style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--color-text-primary)' }}>Rahul Sharma</p>
               <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                 <span style={{
                   width: '5px',
@@ -126,7 +126,7 @@ export default function Dashboard() {
             gap: '8px',
             padding: '10px 14px',
             borderRadius: '10px',
-            background: 'rgba(255,255,255,0.03)',
+            background: 'rgba(0,48,135,0.05)',
             cursor: 'pointer',
           }}>
             <Globe size={16} color="#94A3B8" />
@@ -143,7 +143,7 @@ export default function Dashboard() {
           <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
             <button
               onClick={() => setSidebarOpen(!sidebarOpen)}
-              style={{ background: 'none', border: 'none', color: '#fff', cursor: 'pointer', display: 'none' }}
+              style={{ background: 'none', border: 'none', color: 'var(--color-text-primary)', cursor: 'pointer', display: 'none' }}
               className="lg:hidden"
             >
               <Menu size={22} />

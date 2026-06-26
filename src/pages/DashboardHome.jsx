@@ -3,8 +3,8 @@ import AgentFeed from '../components/AgentFeed'
 import { TrendingUp, Shield, Gift, BookOpen } from 'lucide-react'
 
 const metrics = [
-  { label: 'Digital Adoption Score', value: 74, max: 100, color: '#FFFFFF', icon: <TrendingUp size={20} />, trend: '+12 this month' },
-  { label: 'Financial Literacy Score', value: 61, max: 100, color: '#A1A1AA', icon: <BookOpen size={20} />, trend: '+8 this month' },
+  { label: 'Digital Adoption Score', value: 74, max: 100, color: 'var(--color-text-primary)', icon: <TrendingUp size={20} />, trend: '+12 this month' },
+  { label: 'Financial Literacy Score', value: 61, max: 100, color: 'var(--color-text-secondary)', icon: <BookOpen size={20} />, trend: '+8 this month' },
   { label: 'Fraud Shield Status', value: 'ACTIVE', color: '#10B981', icon: <Shield size={20} />, trend: '0 threats blocked today' },
   { label: 'Opportunities Waiting', value: 3, color: '#F59E0B', icon: <Gift size={20} />, trend: 'New schemes available' },
 ]
@@ -25,7 +25,7 @@ export default function DashboardHome() {
         fontFamily: 'var(--font-display)',
         fontSize: '1.5rem',
         fontWeight: 700,
-        color: '#fff',
+        color: 'var(--color-text-primary)',
         marginBottom: '4px',
       }}>
         Welcome back, Rahul 👋
@@ -61,7 +61,7 @@ export default function DashboardHome() {
                   fontFamily: 'var(--font-display)',
                   fontSize: '2rem',
                   fontWeight: 700,
-                  color: '#fff',
+                  color: 'var(--color-text-primary)',
                   lineHeight: 1,
                 }}>
                   {m.value}
@@ -81,7 +81,7 @@ export default function DashboardHome() {
                 </span>
               )}
             </div>
-            <p style={{ fontSize: '0.8rem', color: '#fff', fontWeight: 500, marginBottom: '4px' }}>
+            <p style={{ fontSize: '0.8rem', color: 'var(--color-text-primary)', fontWeight: 500, marginBottom: '4px' }}>
               {m.label}
             </p>
             <p style={{ fontSize: '0.7rem', color: 'var(--color-text-secondary)' }}>
@@ -111,7 +111,7 @@ export default function DashboardHome() {
             fontFamily: 'var(--font-display)',
             fontSize: '1rem',
             fontWeight: 600,
-            color: '#fff',
+            color: 'var(--color-text-primary)',
             marginBottom: '16px',
           }}>
             Financial Health Radar
@@ -121,8 +121,8 @@ export default function DashboardHome() {
               <RadarChart data={radarData}>
                 <PolarGrid stroke="rgba(255,255,255,0.08)" />
                 <PolarAngleAxis dataKey="subject" tick={{ fill: '#94A3B8', fontSize: 11 }} />
-                <Radar name="Current" dataKey="current" stroke="#FFFFFF" fill="#FFFFFF" fillOpacity={0.2} strokeWidth={2} />
-                <Radar name="Recommended" dataKey="recommended" stroke="#A1A1AA" fill="#A1A1AA" fillOpacity={0.1} strokeWidth={1} strokeDasharray="4 4" />
+                <Radar name="Current" dataKey="current" stroke="var(--color-sbi-navy)" fill="var(--color-sbi-navy)" fillOpacity={0.2} strokeWidth={2} />
+                <Radar name="Recommended" dataKey="recommended" stroke="var(--color-text-secondary)" fill="#A1A1AA" fillOpacity={0.1} strokeWidth={1} strokeDasharray="4 4" />
               </RadarChart>
             </ResponsiveContainer>
           </div>

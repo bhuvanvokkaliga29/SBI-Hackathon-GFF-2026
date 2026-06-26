@@ -65,7 +65,7 @@ export default function ProblemStatement() {
 
         <h2 style={{
           textAlign: 'center',
-          color: '#fff',
+          color: 'var(--color-text-primary)',
           marginBottom: '12px',
         }}>
           The Digital Banking{' '}
@@ -80,8 +80,8 @@ export default function ProblemStatement() {
           lineHeight: 1.6,
         }}>
           India has made massive progress in digital banking. But millions are still left behind.
-          Current solutions are <strong style={{ color: '#fff' }}>reactive</strong> — users must ask for help.
-          Banks only respond <strong style={{ color: '#fff' }}>after</strong> problems occur.
+          Current solutions are <strong style={{ color: 'var(--color-text-primary)' }}>reactive</strong> — users must ask for help.
+          Banks only respond <strong style={{ color: 'var(--color-text-primary)' }}>after</strong> problems occur.
         </p>
 
         {/* Large stat counters */}
@@ -140,7 +140,7 @@ export default function ProblemStatement() {
                 fontFamily: 'var(--font-display)',
                 fontSize: '1.25rem',
                 fontWeight: 700,
-                color: '#fff',
+                color: 'var(--color-text-primary)',
                 marginBottom: '4px',
               }}>
                 {problem.title}

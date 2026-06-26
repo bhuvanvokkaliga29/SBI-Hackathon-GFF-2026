@@ -49,7 +49,7 @@ export default function ImpactStats() {
         <div className="section-eyebrow" style={{ textAlign: 'center' }}>
           PROJECTED IMPACT
         </div>
-        <h2 style={{ textAlign: 'center', color: '#fff', marginBottom: '56px' }}>
+        <h2 style={{ textAlign: 'center', color: 'var(--color-text-primary)', marginBottom: '56px' }}>
           Numbers That <span className="gradient-text-teal">Matter</span>
         </h2>
 
@@ -80,7 +80,7 @@ export default function ImpactStats() {
             <path
               d="M40,5 L55,8 L62,15 L68,12 L75,18 L80,22 L82,30 L78,35 L82,40 L75,42 L70,48 L72,55 L68,60 L62,58 L58,65 L55,72 L50,78 L48,85 L42,90 L38,95 L35,90 L30,85 L28,78 L32,72 L28,65 L22,60 L18,55 L15,48 L18,42 L22,38 L20,30 L25,25 L30,20 L35,15 L38,10 Z"
               fill="none"
-              stroke="#FFFFFF"
+              stroke="var(--color-sbi-navy)"
               strokeWidth="0.5"
             />
           </svg>

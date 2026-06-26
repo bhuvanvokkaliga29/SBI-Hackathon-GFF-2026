@@ -63,7 +63,7 @@ export default function CTASection() {
               y1={`${Math.random() * 100}%`}
               x2={`${Math.random() * 100}%`}
               y2={`${Math.random() * 100}%`}
-              stroke="#FFFFFF"
+              stroke="var(--color-sbi-navy)"
               strokeWidth="0.5"
             />
           ))}
@@ -86,7 +86,7 @@ export default function CTASection() {
           <span style={{
             fontFamily: 'var(--font-mono)',
             fontSize: '0.75rem',
-            color: '#FFFFFF',
+            color: 'var(--color-text-primary)',
             letterSpacing: '0.05em',
           }}>
             Built for Bharat
@@ -111,7 +111,7 @@ export default function CTASection() {
             fontSize: 'clamp(2rem, 6vw, 4.5rem)',
             fontWeight: 700,
             lineHeight: 1.1,
-            color: '#fff',
+            color: 'var(--color-text-primary)',
           }}>
             EVERY INDIAN,
           </div>
@@ -131,7 +131,7 @@ export default function CTASection() {
             fontSize: 'clamp(2rem, 6vw, 4.5rem)',
             fontWeight: 700,
             lineHeight: 1.1,
-            color: '#FFFFFF',
+            color: 'var(--color-text-primary)',
           }}>
             SOME INDIANS.
           </div>

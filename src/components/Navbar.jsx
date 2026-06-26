@@ -84,7 +84,7 @@ export default function Navbar() {
             <circle cx="18" cy="18" r="16" stroke="var(--color-sbi-navy)" strokeWidth="1.5" opacity="0.2" />
             <circle cx="18" cy="18" r="10" stroke="var(--color-sbi-cyan)" strokeWidth="1" opacity="0.6" />
             <circle cx="18" cy="18" r="5" fill="var(--color-sbi-navy)" opacity="0.8" />
-            <circle cx="18" cy="18" r="2.5" fill="#fff" />
+            <circle cx="18" cy="18" r="2.5" fill="var(--color-sbi-navy)" />
           </svg>
           <span style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 700 }}>
             <span style={{ color: 'var(--color-sbi-navy)' }}>SBI</span>{' '}
@@ -137,8 +137,8 @@ export default function Navbar() {
           <button
             style={{
               background: 'none',
-              border: '1px solid #52525B',
-              color: '#A1A1AA',
+              border: '1px solid rgba(0, 48, 135, 0.1)',
+              color: 'var(--color-text-secondary)',
               borderRadius: '8px',
               padding: '6px 10px',
               cursor: 'pointer',

@@ -50,7 +50,7 @@ export default function AgentFeed({ maxItems = 8, autoPlay = true }) {
           fontFamily: 'var(--font-display)',
           fontSize: '1rem',
           fontWeight: 600,
-          color: '#fff',
+          color: 'var(--color-text-primary)',
         }}>
           Agent Activity
         </h4>

@@ -122,7 +122,7 @@ function StepVisual({ step, active }) {
                 borderRadius: '100px',
                 border: '1px solid rgba(255,255,255,0.3)',
                 background: 'rgba(255,255,255,0.08)',
-                color: '#FFFFFF',
+                color: 'var(--color-text-primary)',
                 fontSize: '0.75rem',
                 fontFamily: 'var(--font-mono)',
                 animation: `fadeInUp 0.5s ease-out ${i * 0.1}s both`,
@@ -213,7 +213,7 @@ function StepVisual({ step, active }) {
         <p style={{
           fontFamily: 'var(--font-display)',
           fontSize: '1.1rem',
-          color: '#FFFFFF',
+          color: 'var(--color-text-primary)',
           fontWeight: 600,
         }}>
           Financial Digital Twin — Active
@@ -281,7 +281,7 @@ export default function DigitalTwinExplainer() {
           fontFamily: 'var(--font-display)',
           fontSize: 'clamp(2rem, 7vw, 6rem)',
           fontWeight: 700,
-          color: 'rgba(255,255,255,0.03)',
+          color: 'rgba(0,48,135,0.05)',
           lineHeight: 1,
         }}>
           DIGITAL TWIN
@@ -320,7 +320,7 @@ export default function DigitalTwinExplainer() {
             </div>
 
             <h2 style={{
-              color: '#fff',
+              color: 'var(--color-text-primary)',
               marginBottom: '16px',
               transition: 'opacity 0.4s',
               minHeight: 'clamp(60px, 8vw, 100px)',

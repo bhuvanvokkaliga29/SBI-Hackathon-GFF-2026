@@ -5,9 +5,9 @@ import { agents } from '../data/constants'
 import { Eye, Brain, Zap, MessageSquare, RefreshCw } from 'lucide-react'
 
 const pipelineSteps = [
-  { icon: <Eye size={24} />, title: 'OBSERVE', color: '#FFFFFF', desc: 'Customer uses YONO / UPI / Internet Banking. Digital Twin records every interaction.' },
-  { icon: <Brain size={24} />, title: 'ANALYZE', color: '#A1A1AA', desc: 'Orchestrator processes the Digital Twin state. Detects intent, confusion signals, risk indicators.' },
-  { icon: <Zap size={24} />, title: 'DECIDE', color: '#FFFFFF', desc: 'AI determines which agent should act. Priority scoring across all 8 agents.' },
+  { icon: <Eye size={24} />, title: 'OBSERVE', color: 'var(--color-text-primary)', desc: 'Customer uses YONO / UPI / Internet Banking. Digital Twin records every interaction.' },
+  { icon: <Brain size={24} />, title: 'ANALYZE', color: 'var(--color-text-secondary)', desc: 'Orchestrator processes the Digital Twin state. Detects intent, confusion signals, risk indicators.' },
+  { icon: <Zap size={24} />, title: 'DECIDE', color: 'var(--color-text-primary)', desc: 'AI determines which agent should act. Priority scoring across all 8 agents.' },
   { icon: <MessageSquare size={24} />, title: 'INTERVENE', color: '#F59E0B', desc: 'Right agent activates at the right moment. Contextual, non-intrusive, multilingual nudge.' },
   { icon: <RefreshCw size={24} />, title: 'LEARN', color: '#10B981', desc: 'Outcome recorded back to Digital Twin. System improves with every interaction.' },
 ]
@@ -71,7 +71,7 @@ export default function HowItWorks() {
         <div className="section-eyebrow" style={{ textAlign: 'center' }}>
           THE AGENTIC AI PIPELINE
         </div>
-        <h2 style={{ textAlign: 'center', color: '#fff', marginBottom: '8px' }}>
+        <h2 style={{ textAlign: 'center', color: 'var(--color-text-primary)', marginBottom: '8px' }}>
           How JanMitra AI
         </h2>
         <h2 style={{ textAlign: 'center', marginBottom: '56px' }}>
@@ -108,7 +108,7 @@ export default function HowItWorks() {
                   width: '48px',
                   height: '48px',
                   borderRadius: '12px',
-                  background: activeStep >= i ? `${step.color}20` : 'rgba(255,255,255,0.05)',
+                  background: activeStep >= i ? `${step.color}20` : 'rgba(0,48,135,0.08)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -143,7 +143,7 @@ export default function HowItWorks() {
                   height: '2px',
                   background: activeStep > i
                     ? `linear-gradient(90deg, ${pipelineSteps[i].color}, ${pipelineSteps[i+1].color})`
-                    : 'rgba(255,255,255,0.1)',
+                    : 'rgba(0,48,135,0.1)',
                   transition: 'all 0.4s',
                   flexShrink: 0,
                   display: 'none',
@@ -159,7 +159,7 @@ export default function HowItWorks() {
             fontFamily: 'var(--font-display)',
             fontSize: '1rem',
             fontWeight: 600,
-            color: '#fff',
+            color: 'var(--color-text-primary)',
             marginBottom: '16px',
             textAlign: 'center',
           }}>
@@ -179,7 +179,7 @@ export default function HowItWorks() {
                 style={{
                   padding: '14px 16px',
                   borderRadius: '12px',
-                  background: selectedScenario === i ? 'rgba(255,255,255,0.1)' : 'rgba(255,255,255,0.03)',
+                  background: selectedScenario === i ? 'rgba(0,48,135,0.1)' : 'rgba(0,48,135,0.05)',
                   border: selectedScenario === i ? '1px solid rgba(255,255,255,0.3)' : '1px solid rgba(255,255,255,0.06)',
                   color: selectedScenario === i ? '#FFFFFF' : 'var(--color-text-secondary)',
                   fontSize: '0.8rem',
@@ -200,14 +200,14 @@ export default function HowItWorks() {
               marginTop: '20px',
               padding: '16px',
               borderRadius: '12px',
-              background: 'rgba(255,255,255,0.05)',
+              background: 'rgba(0,48,135,0.08)',
               border: '1px solid rgba(255,255,255,0.15)',
               textAlign: 'center',
             }}>
               <span style={{
                 fontFamily: 'var(--font-mono)',
                 fontSize: '0.7rem',
-                color: '#FFFFFF',
+                color: 'var(--color-text-primary)',
                 letterSpacing: '0.1em',
               }}>
                 AGENTS ACTIVATED

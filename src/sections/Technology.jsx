@@ -32,7 +32,7 @@ export default function Technology() {
         <div className="section-eyebrow" style={{ textAlign: 'center' }}>
           TECHNOLOGY STACK
         </div>
-        <h2 style={{ textAlign: 'center', color: '#fff', marginBottom: '8px' }}>
+        <h2 style={{ textAlign: 'center', color: 'var(--color-text-primary)', marginBottom: '8px' }}>
           Powered by
         </h2>
         <h2 style={{ textAlign: 'center', marginBottom: '48px' }}>

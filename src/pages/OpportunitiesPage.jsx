@@ -3,8 +3,8 @@ import { ArrowRight, Clock, CheckCircle, Users } from 'lucide-react'
 
 const statusConfig = {
   eligible: { label: 'You Qualify', color: '#10B981', icon: <CheckCircle size={12} /> },
-  'pre-approved': { label: 'Pre-approved', color: '#FFFFFF', icon: <CheckCircle size={12} /> },
-  family: { label: 'Family Match', color: '#A1A1AA', icon: <Users size={12} /> },
+  'pre-approved': { label: 'Pre-approved', color: 'var(--color-text-primary)', icon: <CheckCircle size={12} /> },
+  family: { label: 'Family Match', color: 'var(--color-text-secondary)', icon: <Users size={12} /> },
 }
 
 export default function OpportunitiesPage() {
@@ -14,7 +14,7 @@ export default function OpportunitiesPage() {
         fontFamily: 'var(--font-display)',
         fontSize: '1.5rem',
         fontWeight: 700,
-        color: '#fff',
+        color: 'var(--color-text-primary)',
         marginBottom: '4px',
       }}>
         Opportunities For You 💡
@@ -37,11 +37,11 @@ export default function OpportunitiesPage() {
       }}>
         <span style={{ fontSize: '1.5rem' }}>💡</span>
         <div>
-          <p style={{ fontWeight: 600, color: '#fff', fontSize: '0.9rem' }}>
+          <p style={{ fontWeight: 600, color: 'var(--color-text-primary)', fontSize: '0.9rem' }}>
             {opportunities.filter(o => o.status === 'eligible').length} opportunities match your profile
           </p>
           <p style={{ fontSize: '0.75rem', color: '#94A3B8' }}>
-            Estimated combined benefit: <strong style={{ color: '#FFFFFF' }}>₹94,000+ annually</strong>
+            Estimated combined benefit: <strong style={{ color: 'var(--color-text-primary)' }}>₹94,000+ annually</strong>
           </p>
         </div>
       </div>
@@ -96,7 +96,7 @@ export default function OpportunitiesPage() {
                 fontFamily: 'var(--font-display)',
                 fontSize: '1rem',
                 fontWeight: 600,
-                color: '#fff',
+                color: 'var(--color-text-primary)',
                 marginBottom: '4px',
                 lineHeight: 1.3,
               }}>

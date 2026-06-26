@@ -32,7 +32,7 @@ export default function Footer() {
   return (
     <footer style={{
       position: 'relative',
-      background: '#050505',
+      background: 'var(--color-bg-deep)',
       borderTop: '1px solid #52525B',
       overflow: 'hidden',
     }}>
@@ -41,8 +41,8 @@ export default function Footer() {
         position: 'absolute',
         inset: 0,
         backgroundImage: `
-          linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px)
+          linear-gradient(rgba(0,48,135,0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(0,48,135,0.04) 1px, transparent 1px)
         `,
         backgroundSize: '60px 60px',
         animation: 'grid-pulse 8s ease-in-out infinite',
@@ -53,15 +53,15 @@ export default function Footer() {
         <div style={{ marginBottom: '48px', textAlign: 'center' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px', marginBottom: '12px' }}>
             <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
-              <circle cx="18" cy="18" r="16" stroke="#52525B" strokeWidth="1.5" opacity="0.4" />
-              <circle cx="18" cy="18" r="10" stroke="#FFFFFF" strokeWidth="1" opacity="0.6" />
+              <circle cx="18" cy="18" r="16" stroke="rgba(0, 48, 135, 0.2)" strokeWidth="1.5" opacity="0.4" />
+              <circle cx="18" cy="18" r="10" stroke="var(--color-sbi-navy)" strokeWidth="1" opacity="0.6" />
               <circle cx="18" cy="18" r="5" fill="#52525B" opacity="0.8" />
-              <circle cx="18" cy="18" r="2.5" fill="#fff" />
+              <circle cx="18" cy="18" r="2.5" fill="var(--color-sbi-navy)" />
             </svg>
             <span style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', fontWeight: 700 }}>
-              <span style={{ color: '#FFFFFF' }}>SBI</span>{' '}
-              <span style={{ color: '#A1A1AA' }}>JanMitra</span>{' '}
-              <span style={{ color: '#FFFFFF' }}>AI</span>
+              <span style={{ color: 'var(--color-text-primary)' }}>SBI</span>{' '}
+              <span style={{ color: 'var(--color-text-secondary)' }}>JanMitra</span>{' '}
+              <span style={{ color: 'var(--color-text-primary)' }}>AI</span>
             </span>
           </div>
           <p style={{ color: 'var(--color-text-secondary)', fontStyle: 'italic', fontSize: '0.95rem' }}>
@@ -82,7 +82,7 @@ export default function Footer() {
                 fontFamily: 'var(--font-display)',
                 fontSize: '0.9rem',
                 fontWeight: 600,
-                color: '#fff',
+                color: 'var(--color-text-primary)',
                 marginBottom: '16px',
                 letterSpacing: '0.05em',
               }}>

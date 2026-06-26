@@ -40,15 +40,15 @@ export default function PageLoader({ onComplete }) {
       <div ref={logoRef} style={{ opacity: 0, textAlign: 'center' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '12px', marginBottom: '8px' }}>
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-            <circle cx="24" cy="24" r="22" stroke="#FFFFFF" strokeWidth="2" opacity="0.3" />
-            <circle cx="24" cy="24" r="16" stroke="#FFFFFF" strokeWidth="1.5" opacity="0.5" />
-            <circle cx="24" cy="24" r="8" fill="#FFFFFF" opacity="0.8" />
-            <circle cx="24" cy="24" r="4" fill="#fff" />
+            <circle cx="24" cy="24" r="22" stroke="var(--color-sbi-navy)" strokeWidth="2" opacity="0.3" />
+            <circle cx="24" cy="24" r="16" stroke="var(--color-sbi-navy)" strokeWidth="1.5" opacity="0.5" />
+            <circle cx="24" cy="24" r="8" fill="var(--color-sbi-navy)" opacity="0.8" />
+            <circle cx="24" cy="24" r="4" fill="var(--color-sbi-navy)" />
           </svg>
           <div style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.5rem, 3vw, 2rem)' }}>
-            <span style={{ color: '#FFFFFF', fontWeight: 700 }}>SBI</span>{' '}
-            <span style={{ color: '#fff', fontWeight: 700 }}>JanMitra</span>{' '}
-            <span style={{ color: '#FFFFFF', fontWeight: 700 }}>AI</span>
+            <span style={{ color: 'var(--color-text-primary)', fontWeight: 700 }}>SBI</span>{' '}
+            <span style={{ color: 'var(--color-text-primary)', fontWeight: 700 }}>JanMitra</span>{' '}
+            <span style={{ color: 'var(--color-text-primary)', fontWeight: 700 }}>AI</span>
           </div>
         </div>
       </div>

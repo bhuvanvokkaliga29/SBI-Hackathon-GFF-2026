@@ -24,8 +24,8 @@ const radarData = [
 ]
 
 const twinMetrics = [
-  { label: 'Literacy Score', value: 61, max: 100, color: '#A1A1AA' },
-  { label: 'Adoption Score', value: 74, max: 100, color: '#FFFFFF' },
+  { label: 'Literacy Score', value: 61, max: 100, color: 'var(--color-text-secondary)' },
+  { label: 'Adoption Score', value: 74, max: 100, color: 'var(--color-text-primary)' },
   { label: 'Fraud Risk', value: 12, max: 100, color: '#EF4444', invert: true },
   { label: 'Wellness Score', value: 68, max: 100, color: '#EC4899' },
 ]
@@ -54,7 +54,7 @@ function CircularProgress({ value, max, color, size = 80, label }) {
           style={{ transition: 'stroke-dashoffset 1s ease' }}
         />
         <text x="40" y="40" textAnchor="middle" dominantBaseline="central"
-          fill="#fff" fontFamily="var(--font-display)" fontSize="16" fontWeight="700">
+          fill="var(--color-sbi-navy)" fontFamily="var(--font-display)" fontSize="16" fontWeight="700">
           {value}
         </text>
       </svg>
@@ -112,10 +112,10 @@ function HealthTab() {
       <div style={{ height: '200px' }}>
         <ResponsiveContainer width="100%" height="100%">
           <RadarChart data={radarData}>
-            <PolarGrid stroke="rgba(255,255,255,0.1)" />
+            <PolarGrid stroke="rgba(0,48,135,0.1)" />
             <PolarAngleAxis dataKey="subject" tick={{ fill: '#94A3B8', fontSize: 10 }} />
-            <Radar name="Current" dataKey="current" stroke="#FFFFFF" fill="#FFFFFF" fillOpacity={0.2} strokeWidth={2} />
-            <Radar name="Recommended" dataKey="recommended" stroke="#A1A1AA" fill="#A1A1AA" fillOpacity={0.1} strokeWidth={1} strokeDasharray="4 4" />
+            <Radar name="Current" dataKey="current" stroke="var(--color-sbi-navy)" fill="var(--color-sbi-navy)" fillOpacity={0.2} strokeWidth={2} />
+            <Radar name="Recommended" dataKey="recommended" stroke="var(--color-text-secondary)" fill="#A1A1AA" fillOpacity={0.1} strokeWidth={1} strokeDasharray="4 4" />
           </RadarChart>
         </ResponsiveContainer>
       </div>
@@ -126,8 +126,8 @@ function HealthTab() {
         background: 'rgba(255,255,255,0.08)',
         border: '1px solid rgba(255,255,255,0.15)',
       }}>
-        <span style={{ fontSize: '0.7rem', color: '#FFFFFF', fontFamily: 'var(--font-mono)' }}>NEXT BEST ACTION</span>
-        <p style={{ fontSize: '0.8rem', color: '#fff', marginTop: '4px' }}>
+        <span style={{ fontSize: '0.7rem', color: 'var(--color-text-primary)', fontFamily: 'var(--font-mono)' }}>NEXT BEST ACTION</span>
+        <p style={{ fontSize: '0.8rem', color: 'var(--color-text-primary)', marginTop: '4px' }}>
           ❤️ Samridhi suggests: Start a ₹2,000/month emergency fund SIP to reach 85% wellness.
         </p>
       </div>
@@ -142,14 +142,14 @@ function OpportunitiesTab() {
         <div key={i} style={{
           padding: '14px',
           borderRadius: '12px',
-          background: 'rgba(255,255,255,0.03)',
+          background: 'rgba(0,48,135,0.05)',
           border: '1px solid rgba(255,255,255,0.06)',
           borderLeft: `3px solid ${opp.color}`,
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
             <div>
               <span style={{ fontSize: '1.1rem', marginRight: '8px' }}>{opp.icon}</span>
-              <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#fff' }}>{opp.scheme}</span>
+              <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--color-text-primary)' }}>{opp.scheme}</span>
             </div>
             <span style={{
               fontSize: '0.6rem',
@@ -179,8 +179,8 @@ function LanguageTab() {
           <button key={lang} onClick={() => setSelectedLang(lang)} style={{
             padding: '6px 14px',
             borderRadius: '100px',
-            border: selectedLang === lang ? '1px solid #FFFFFF' : '1px solid rgba(255,255,255,0.1)',
-            background: selectedLang === lang ? 'rgba(255,255,255,0.1)' : 'transparent',
+            border: selectedLang === lang ? '1px solid #FFFFFF' : '1px solid rgba(0,48,135,0.1)',
+            background: selectedLang === lang ? 'rgba(0,48,135,0.1)' : 'transparent',
             color: selectedLang === lang ? '#FFFFFF' : '#94A3B8',
             fontSize: '0.75rem',
             cursor: 'pointer',
@@ -202,11 +202,11 @@ function LanguageTab() {
             gap: '12px',
             padding: '10px 14px',
             borderRadius: '10px',
-            background: 'rgba(255,255,255,0.03)',
+            background: 'rgba(0,48,135,0.05)',
           }}>
             <span style={{ fontSize: '1.2rem' }}>{item.icon}</span>
             <div>
-              <p style={{ fontSize: '0.8rem', fontWeight: 500, color: '#fff' }}>{item.label}</p>
+              <p style={{ fontSize: '0.8rem', fontWeight: 500, color: 'var(--color-text-primary)' }}>{item.label}</p>
               <p style={{ fontSize: '0.65rem', color: '#94A3B8' }}>{item.desc}</p>
             </div>
           </div>
@@ -255,7 +255,7 @@ export default function LiveDemo() {
         <div className="section-eyebrow" style={{ textAlign: 'center' }}>
           LIVE DASHBOARD PREVIEW
         </div>
-        <h2 style={{ textAlign: 'center', color: '#fff', marginBottom: '8px' }}>
+        <h2 style={{ textAlign: 'center', color: 'var(--color-text-primary)', marginBottom: '8px' }}>
           Experience the
         </h2>
         <h2 style={{ textAlign: 'center', marginBottom: '48px' }}>
@@ -267,10 +267,10 @@ export default function LiveDemo() {
           maxWidth: '800px',
           margin: '0 auto',
           borderRadius: '16px',
-          border: '2px solid rgba(255,255,255,0.1)',
+          border: '2px solid rgba(0,48,135,0.1)',
           background: 'var(--color-bg-surface)',
           overflow: 'hidden',
-          boxShadow: '0 20px 80px rgba(0,0,0,0.5), 0 0 60px rgba(255,255,255,0.05)',
+          boxShadow: '0 20px 80px rgba(0,0,0,0.5), 0 0 60px rgba(0,48,135,0.08)',
         }}>
           {/* Laptop Top Bar */}
           <div style={{

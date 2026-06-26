@@ -113,7 +113,7 @@ export default function FraudAlert({ show, onClose, message = "Suspicious activi
           fontFamily: 'var(--font-display)',
           fontSize: '1.5rem',
           fontWeight: 700,
-          color: '#fff',
+          color: 'var(--color-text-primary)',
           margin: '12px 0',
         }}>
           Fraud Attempt Detected

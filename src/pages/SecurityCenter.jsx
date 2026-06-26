@@ -58,7 +58,7 @@ export default function SecurityCenter() {
         fontFamily: 'var(--font-display)',
         fontSize: '1.5rem',
         fontWeight: 700,
-        color: '#fff',
+        color: 'var(--color-text-primary)',
         marginBottom: '4px',
       }}>
         Security Center 🛡️
@@ -118,7 +118,7 @@ export default function SecurityCenter() {
             fontFamily: 'var(--font-display)',
             fontSize: '1rem',
             fontWeight: 600,
-            color: '#fff',
+            color: 'var(--color-text-primary)',
             marginBottom: '16px',
           }}>
             Recent Activity
@@ -158,7 +158,7 @@ export default function SecurityCenter() {
             fontFamily: 'var(--font-display)',
             fontSize: '1rem',
             fontWeight: 600,
-            color: '#fff',
+            color: 'var(--color-text-primary)',
             marginBottom: '24px',
           }}>
             Security Score
@@ -177,7 +177,7 @@ export default function SecurityCenter() {
               style={{ transition: 'stroke-dashoffset 1s ease' }}
             />
             <text x="60" y="55" textAnchor="middle" dominantBaseline="central"
-              fill="#fff" fontFamily="var(--font-display)" fontSize="28" fontWeight="700">
+              fill="var(--color-sbi-navy)" fontFamily="var(--font-display)" fontSize="28" fontWeight="700">
               {securityScore}
             </text>
             <text x="60" y="78" textAnchor="middle"
@@ -192,7 +192,7 @@ export default function SecurityCenter() {
             marginTop: '16px',
             padding: '12px',
             borderRadius: '10px',
-            background: 'rgba(255,255,255,0.03)',
+            background: 'rgba(0,48,135,0.05)',
             fontSize: '0.75rem',
             color: '#94A3B8',
             textAlign: 'left',
@@ -222,7 +222,7 @@ export default function SecurityCenter() {
         fontFamily: 'var(--font-display)',
         fontSize: '1.1rem',
         fontWeight: 600,
-        color: '#fff',
+        color: 'var(--color-text-primary)',
         marginBottom: '16px',
       }}>
         📚 Know Your Threats — Stay Safe
@@ -243,7 +243,7 @@ export default function SecurityCenter() {
               <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
                 <span style={{ fontSize: '1.5rem' }}>{scam.icon}</span>
                 <div>
-                  <p style={{ fontWeight: 600, color: '#fff', fontSize: '0.9rem' }}>{scam.title}</p>
+                  <p style={{ fontWeight: 600, color: 'var(--color-text-primary)', fontSize: '0.9rem' }}>{scam.title}</p>
                   <span style={{
                     fontSize: '0.6rem',
                     padding: '2px 8px',

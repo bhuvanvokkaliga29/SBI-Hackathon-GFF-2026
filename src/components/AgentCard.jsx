@@ -93,7 +93,7 @@ export default function AgentCard({ agent, onClick }) {
         fontFamily: 'var(--font-display)',
         fontSize: '1.15rem',
         fontWeight: 700,
-        color: '#fff',
+        color: 'var(--color-text-primary)',
         marginBottom: '8px',
         lineHeight: 1.3,
       }}>

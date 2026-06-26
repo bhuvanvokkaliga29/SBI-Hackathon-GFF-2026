@@ -6,10 +6,10 @@ import { ArrowLeft, Eye, Brain, Zap, MessageSquare, RefreshCw, CheckCircle, Chev
 
 const pipelineNodes = [
   { icon: <Eye size={18} />, label: 'Customer Activity', color: '#94A3B8' },
-  { icon: '👤', label: 'Digital Twin Update', color: '#FFFFFF', isEmoji: true },
+  { icon: '👤', label: 'Digital Twin Update', color: 'var(--color-text-primary)', isEmoji: true },
   { icon: <Brain size={18} />, label: 'Orchestrator Analysis', color: '#6366F1' },
   { icon: <Zap size={18} />, label: 'Agent Selection', color: '#F59E0B' },
-  { icon: <MessageSquare size={18} />, label: 'Intervention', color: '#A1A1AA' },
+  { icon: <MessageSquare size={18} />, label: 'Intervention', color: 'var(--color-text-secondary)' },
   { icon: <CheckCircle size={18} />, label: 'Outcome', color: '#10B981' },
 ]
 
@@ -69,19 +69,19 @@ export default function DemoPage() {
           Back to Home
         </Link>
         <span style={{ fontFamily: 'var(--font-display)', fontSize: '1rem', fontWeight: 700 }}>
-          <span style={{ color: '#FFFFFF' }}>SBI</span>{' '}
-          <span style={{ color: '#fff' }}>JanMitra</span>{' '}
-          <span style={{ color: '#FFFFFF' }}>AI</span>
+          <span style={{ color: 'var(--color-text-primary)' }}>SBI</span>{' '}
+          <span style={{ color: 'var(--color-text-primary)' }}>JanMitra</span>{' '}
+          <span style={{ color: 'var(--color-text-primary)' }}>AI</span>
           <span style={{ color: '#94A3B8', fontWeight: 400, fontSize: '0.85rem' }}> — Agent Demo</span>
         </span>
-        <Link to="/dashboard" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '0.85rem', fontWeight: 500 }}>
+        <Link to="/dashboard" style={{ color: 'var(--color-text-primary)', textDecoration: 'none', fontSize: '0.85rem', fontWeight: 500 }}>
           View Dashboard →
         </Link>
       </div>
 
       <div style={{ padding: 'clamp(24px, 4vw, 48px)', maxWidth: '1400px', margin: '0 auto' }}>
         <div className="section-eyebrow" style={{ marginBottom: '8px' }}>INTERACTIVE DEMO</div>
-        <h2 style={{ color: '#fff', marginBottom: '8px', fontSize: 'clamp(1.5rem, 3vw, 2.2rem)' }}>
+        <h2 style={{ color: 'var(--color-text-primary)', marginBottom: '8px', fontSize: 'clamp(1.5rem, 3vw, 2.2rem)' }}>
           Watch AI Agents <span className="gradient-text-teal">In Action</span>
         </h2>
         <p style={{ color: 'var(--color-text-secondary)', marginBottom: '40px', maxWidth: '600px', fontSize: '0.95rem' }}>
@@ -99,7 +99,7 @@ export default function DemoPage() {
               fontFamily: 'var(--font-display)',
               fontSize: '1rem',
               fontWeight: 600,
-              color: '#fff',
+              color: 'var(--color-text-primary)',
               marginBottom: '16px',
             }}>
               Select a Scenario
@@ -115,7 +115,7 @@ export default function DemoPage() {
                     borderRadius: '12px',
                     background: selectedId === scenario.id ? 'rgba(255,255,255,0.08)' : 'rgba(13,27,62,0.6)',
                     border: selectedId === scenario.id ? '1px solid rgba(255,255,255,0.3)' : '1px solid rgba(255,255,255,0.06)',
-                    color: '#fff',
+                    color: 'var(--color-text-primary)',
                     cursor: animating ? 'wait' : 'pointer',
                     textAlign: 'left',
                     transition: 'all 0.2s',
@@ -128,8 +128,8 @@ export default function DemoPage() {
                       fontSize: '0.6rem',
                       padding: '3px 8px',
                       borderRadius: '100px',
-                      background: 'rgba(255,255,255,0.1)',
-                      color: '#FFFFFF',
+                      background: 'rgba(0,48,135,0.1)',
+                      color: 'var(--color-text-primary)',
                       fontFamily: 'var(--font-mono)',
                       flexShrink: 0,
                       marginLeft: '8px',
@@ -152,7 +152,7 @@ export default function DemoPage() {
               fontFamily: 'var(--font-display)',
               fontSize: '1rem',
               fontWeight: 600,
-              color: '#fff',
+              color: 'var(--color-text-primary)',
               marginBottom: '20px',
             }}>
               AI Pipeline
@@ -170,7 +170,7 @@ export default function DemoPage() {
                   <div style={{
                     padding: '12px 16px',
                     borderRadius: '12px',
-                    background: activeNode >= i ? `${node.color}15` : 'rgba(255,255,255,0.03)',
+                    background: activeNode >= i ? `${node.color}15` : 'rgba(0,48,135,0.05)',
                     border: `1px solid ${activeNode >= i ? node.color + '40' : 'rgba(255,255,255,0.06)'}`,
                     display: 'flex',
                     alignItems: 'center',
@@ -196,7 +196,7 @@ export default function DemoPage() {
                     <div style={{
                       width: '20px',
                       height: '2px',
-                      background: activeNode > i ? `linear-gradient(90deg, ${pipelineNodes[i].color}, ${pipelineNodes[i+1].color})` : 'rgba(255,255,255,0.1)',
+                      background: activeNode > i ? `linear-gradient(90deg, ${pipelineNodes[i].color}, ${pipelineNodes[i+1].color})` : 'rgba(0,48,135,0.1)',
                       transition: 'all 0.4s',
                     }} />
                   )}
@@ -209,12 +209,12 @@ export default function DemoPage() {
               <div style={{
                 padding: '16px',
                 borderRadius: '12px',
-                background: 'rgba(255,255,255,0.05)',
+                background: 'rgba(0,48,135,0.08)',
                 border: '1px solid rgba(255,255,255,0.15)',
                 marginBottom: '24px',
                 textAlign: 'center',
               }}>
-                <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.65rem', color: '#FFFFFF', letterSpacing: '0.1em' }}>
+                <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.65rem', color: 'var(--color-text-primary)', letterSpacing: '0.1em' }}>
                   AGENTS ACTIVATED
                 </span>
                 <div style={{ display: 'flex', gap: '10px', justifyContent: 'center', marginTop: '10px', flexWrap: 'wrap' }}>
@@ -248,14 +248,14 @@ export default function DemoPage() {
                 <div style={{
                   padding: '16px 20px',
                   borderRadius: '12px',
-                  background: 'rgba(255,255,255,0.03)',
+                  background: 'rgba(0,48,135,0.05)',
                   border: '1px solid rgba(255,255,255,0.06)',
                   marginBottom: '12px',
                 }}>
                   <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.65rem', color: '#F59E0B', letterSpacing: '0.1em' }}>
                     TRIGGER
                   </span>
-                  <p style={{ fontSize: '0.85rem', color: '#fff', marginTop: '4px' }}>{selected.trigger}</p>
+                  <p style={{ fontSize: '0.85rem', color: 'var(--color-text-primary)', marginTop: '4px' }}>{selected.trigger}</p>
                 </div>
 
                 {/* Intervention Card */}
@@ -266,12 +266,12 @@ export default function DemoPage() {
                   border: '1px solid rgba(255,255,255,0.2)',
                   marginBottom: '12px',
                 }}>
-                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.65rem', color: '#FFFFFF', letterSpacing: '0.1em' }}>
+                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.65rem', color: 'var(--color-text-primary)', letterSpacing: '0.1em' }}>
                     CUSTOMER RECEIVES
                   </span>
                   <p style={{
                     fontSize: '1rem',
-                    color: '#fff',
+                    color: 'var(--color-text-primary)',
                     marginTop: '8px',
                     lineHeight: 1.6,
                     fontWeight: 500,

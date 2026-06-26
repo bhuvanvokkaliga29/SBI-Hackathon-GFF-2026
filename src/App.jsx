@@ -42,7 +42,7 @@ function App() {
       {loading && <PageLoader onComplete={() => setLoading(false)} />}
       <Suspense fallback={
         <div className="loader-screen">
-          <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', color: '#FFFFFF' }}>
+          <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', color: 'var(--color-text-primary)' }}>
             Loading...
           </div>
         </div>

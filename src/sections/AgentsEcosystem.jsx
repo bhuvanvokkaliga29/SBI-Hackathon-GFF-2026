@@ -92,7 +92,7 @@ function AgentModal({ agent, onClose }) {
               fontFamily: 'var(--font-display)',
               fontSize: '1.5rem',
               fontWeight: 700,
-              color: '#fff',
+              color: 'var(--color-text-primary)',
             }}>
               {agent.name}
             </h3>
@@ -100,7 +100,7 @@ function AgentModal({ agent, onClose }) {
         </div>
 
         <p style={{
-          color: '#FFFFFF',
+          color: 'var(--color-text-primary)',
           fontSize: '1rem',
           fontWeight: 500,
           marginBottom: '20px',
@@ -113,7 +113,7 @@ function AgentModal({ agent, onClose }) {
           fontFamily: 'var(--font-display)',
           fontSize: '0.9rem',
           fontWeight: 600,
-          color: '#fff',
+          color: 'var(--color-text-primary)',
           marginBottom: '12px',
           textTransform: 'uppercase',
           letterSpacing: '0.1em',
@@ -151,7 +151,7 @@ function AgentModal({ agent, onClose }) {
           <div style={{
             padding: '16px',
             borderRadius: '12px',
-            background: 'rgba(255,255,255,0.03)',
+            background: 'rgba(0,48,135,0.05)',
             border: '1px solid rgba(255,255,255,0.06)',
           }}>
             <span style={{
@@ -163,7 +163,7 @@ function AgentModal({ agent, onClose }) {
             }}>
               AI Model
             </span>
-            <p style={{ color: '#fff', fontSize: '0.85rem', marginTop: '4px', fontWeight: 500 }}>
+            <p style={{ color: 'var(--color-text-primary)', fontSize: '0.85rem', marginTop: '4px', fontWeight: 500 }}>
               {agent.aiModel}
             </p>
           </div>
@@ -226,7 +226,7 @@ export default function AgentsEcosystem() {
         <div className="section-eyebrow" style={{ textAlign: 'center' }}>
           THE AGENTIC AI ECOSYSTEM
         </div>
-        <h2 style={{ textAlign: 'center', color: '#fff', marginBottom: '8px' }}>
+        <h2 style={{ textAlign: 'center', color: 'var(--color-text-primary)', marginBottom: '8px' }}>
           8 Intelligent Agents.
         </h2>
         <h2 style={{

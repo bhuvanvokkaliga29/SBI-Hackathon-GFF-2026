@@ -36,7 +36,7 @@ export default function DigitalTwinOrb({ size = 320, animate = true }) {
             cy={size / 2}
             r={size * scale * 0.4}
             fill="none"
-            stroke="#FFFFFF"
+            stroke="var(--color-sbi-navy)"
             strokeWidth="0.5"
             opacity="0.15"
             style={{
@@ -86,15 +86,15 @@ export default function DigitalTwinOrb({ size = 320, animate = true }) {
         })}
 
         {/* Center silhouette */}
-        <circle cx={size / 2} cy={size / 2} r={20} fill="#FFFFFF" opacity="0.15" />
-        <circle cx={size / 2} cy={size / 2} r={12} fill="#FFFFFF" opacity="0.3" />
-        <circle cx={size / 2} cy={size / 2} r={6} fill="#FFFFFF" opacity="0.8" />
-        <circle cx={size / 2} cy={size / 2} r={3} fill="#fff" />
+        <circle cx={size / 2} cy={size / 2} r={20} fill="var(--color-sbi-navy)" opacity="0.15" />
+        <circle cx={size / 2} cy={size / 2} r={12} fill="var(--color-sbi-navy)" opacity="0.3" />
+        <circle cx={size / 2} cy={size / 2} r={6} fill="var(--color-sbi-navy)" opacity="0.8" />
+        <circle cx={size / 2} cy={size / 2} r={3} fill="var(--color-sbi-navy)" />
 
         {/* Human silhouette hint */}
         <g transform={`translate(${size / 2}, ${size / 2 - 8})`} opacity="0.6">
-          <circle cx="0" cy="-10" r="5" fill="#FFFFFF" opacity="0.5" />
-          <ellipse cx="0" cy="4" rx="7" ry="10" fill="#FFFFFF" opacity="0.3" />
+          <circle cx="0" cy="-10" r="5" fill="var(--color-sbi-navy)" opacity="0.5" />
+          <ellipse cx="0" cy="4" rx="7" ry="10" fill="var(--color-sbi-navy)" opacity="0.3" />
         </g>
       </svg>
 
